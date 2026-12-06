@@ -21,30 +21,34 @@ body {
   
   #topbar {
     background: #f2929b;
-    height: 60px;
+    height: 120px;
     width: 100%;
-    text-align: right;
-    line-height: 10px;
     font-size: 25px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    padding: 0 0 0 145px;   /* apple sits 145px from the left, like movies */
   }
-  
+
   #topbar ul {
     list-style: none;
     margin: 0;
     padding: 0;
   }
-  
-  #topbar li{
+
+  #topbar li {
     display: inline;
     margin-right: 80px;
   }
-  
+
   #topbar a {
     color: white;
     font-weight: 800;
     text-decoration: none;
   }
-  
+
   #topbar a:hover {
     color: pink;
   }
@@ -66,16 +70,11 @@ body {
     height: auto; 
   }
   
-  #topbar {
-    position: relative;
-  }
-  
   .apple {
-    position: absolute;
-    top: -45px;
-    left: 145px;
+    position: static;
     width: 80px;
     height: auto;
+    display: block;
   }
   
   .full-apple {
@@ -116,15 +115,14 @@ body {
   
   <div id="topbar">
     <a href="index.html">
-   <img src="cutapple.png" alt="apple button for home screen" class="cut apple for home page">
-  </a>
-  <ul>
-    
-    <li><a href="art.html">Art</a></li>
-    <li><a href="movies.html">Movies</a></li>
-    <li><a href="about.html">About</a></li>
-  </ul>
-</div>
+      <img src="cutapple.png" alt="drawn half apple button" class="apple">
+    </a>
+    <ul>
+      <li><a href="art.html">Art</a></li>
+      <li><a href="movies.html">Movies</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </div>
 
   <div class="content">
   <h1>My Creative Side Quests</h1>
