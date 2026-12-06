@@ -20,22 +20,27 @@ body {
   }
   
   #topbar {
+    /* used claude ai to help me debug this section*/
     background: #f2929b;
-    height: 60px;
+    height: 120px;
     width: 100%;
     text-align: right;
-    line-height: 10px;
     font-size: 25px;
     position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    padding: 0 20px;
   }
-  
+
   #topbar ul {
     list-style: none;
     margin: 0;
     padding: 0;
   }
-  
-  #topbar li{
+
+  #topbar li {
     display: inline;
     margin-right: 80px;
   }
@@ -68,11 +73,10 @@ body {
   }
   
   .apple {
-    position: absolute;
-    top: -45px;
-    left: 145px;
+    position: static;
     width: 80px;
     height: auto;
+    display: block;
   }
   
   .full-apple {
